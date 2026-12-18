@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1040" font-family="'Open Sans','Segoe UI',Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7fafc"/>
+      <stop offset="1" stop-color="#e9eef5"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#8ba0b8" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1040" fill="url(#bg)"/>
+
+  <!-- Title -->
+  <text x="800" y="78" text-anchor="middle" font-size="46" font-weight="700" fill="#173b61">Self-Hosted Infrastructure Platform</text>
+  <text x="800" y="120" text-anchor="middle" font-size="26" fill="#5b7088">Proxmox virtualization · NAS storage · reverse-proxied services · Linux automation</text>
+
+  <!-- Layer: Access -->
+  <g filter="url(#sh)">
+    <rect x="560" y="170" width="480" height="92" rx="16" fill="#173b61"/>
+  </g>
+  <text x="800" y="217" text-anchor="middle" font-size="27" font-weight="600" fill="#ffffff">Internet / LAN Users</text>
+  <text x="800" y="246" text-anchor="middle" font-size="19" fill="#aec6e4">secure remote access</text>
+
+  <!-- arrow -->
+  <path d="M800 262 L800 312" stroke="#149ddd" stroke-width="5" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#149ddd"/></marker></defs>
+
+  <!-- Layer: Reverse proxy -->
+  <g filter="url(#sh)">
+    <rect x="500" y="312" width="600" height="92" rx="16" fill="#149ddd"/>
+  </g>
+  <text x="800" y="358" text-anchor="middle" font-size="27" font-weight="600" fill="#ffffff">Reverse Proxy (Nginx) + TLS</text>
+  <text x="800" y="387" text-anchor="middle" font-size="19" fill="#e3f3fc">public &amp; private service routing</text>
+
+  <path d="M800 404 L800 452" stroke="#149ddd" stroke-width="5" marker-end="url(#a)"/>
+
+  <!-- Layer: Proxmox host -->
+  <g filter="url(#sh)">
+    <rect x="300" y="452" width="1000" height="280" rx="18" fill="#ffffff" stroke="#d2dcea" stroke-width="2"/>
+  </g>
+  <rect x="300" y="452" width="1000" height="56" rx="18" fill="#e9711c"/>
+  <rect x="300" y="480" width="1000" height="28" fill="#e9711c"/>
+  <text x="330" y="490" font-size="25" font-weight="700" fill="#ffffff">Proxmox VE — VMs &amp; LXC containers (Ubuntu Server)</text>
+
+  <!-- service tiles -->
+  <g font-size="22" font-weight="600" text-anchor="middle">
+    <g filter="url(#sh)"><rect x="332" y="540" width="200" height="76" rx="12" fill="#1e2a52"/></g>
+    <text x="432" y="578" fill="#fff">Immich</text><text x="432" y="602" font-size="15" font-weight="400" fill="#b9c3e0">photos</text>
+
+    <g filter="url(#sh)"><rect x="552" y="540" width="200" height="76" rx="12" fill="#e5a00d"/></g>
+    <text x="652" y="578" fill="#fff">Plex</text><text x="652" y="602" font-size="15" font-weight="400" fill="#fff4d8">media</text>
+
+    <g filter="url(#sh)"><rect x="772" y="540" width="200" height="76" rx="12" fill="#003545"/></g>
+    <text x="872" y="578" fill="#fff">MariaDB</text><text x="872" y="602" font-size="15" font-weight="400" fill="#bcd4dc">database</text>
+
+    <g filter="url(#sh)"><rect x="992" y="540" width="276" height="76" rx="12" fill="#404040"/></g>
+    <text x="1130" y="578" fill="#fff">Perforce Helix Core</text><text x="1130" y="602" font-size="15" font-weight="400" fill="#cccccc">version control</text>
+
+    <g filter="url(#sh)"><rect x="332" y="632" width="460" height="76" rx="12" fill="#149ddd"/></g>
+    <text x="562" y="670" fill="#fff">Personal Websites</text><text x="562" y="694" font-size="15" font-weight="400" fill="#e3f3fc">public + private</text>
+
+    <g filter="url(#sh)"><rect x="808" y="632" width="460" height="76" rx="12" fill="#2d8a4e"/></g>
+    <text x="1038" y="670" fill="#fff">Automated Backups &amp; Monitoring</text><text x="1038" y="694" font-size="15" font-weight="400" fill="#d6f0df">scheduled jobs</text>
+  </g>
+
+  <path d="M800 732 L800 780" stroke="#149ddd" stroke-width="5" marker-end="url(#a)"/>
+
+  <!-- Layer: Storage -->
+  <g filter="url(#sh)">
+    <rect x="360" y="780" width="880" height="180" rx="18" fill="#173b61"/>
+  </g>
+  <text x="800" y="828" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">Storage Layer</text>
+  <g text-anchor="middle" font-size="22" fill="#ffffff" font-weight="600">
+    <g><rect x="400" y="852" width="360" height="80" rx="12" fill="#0f2a46"/>
+       <text x="580" y="890">UGREEN NAS</text><text x="580" y="916" font-size="16" font-weight="400" fill="#aec6e4">RAID 10</text></g>
+    <g><rect x="840" y="852" width="360" height="80" rx="12" fill="#0f2a46"/>
+       <text x="1020" y="890">QNAP NAS</text><text x="1020" y="916" font-size="16" font-weight="400" fill="#aec6e4">RAID 1</text></g>
+  </g>
+</svg>
